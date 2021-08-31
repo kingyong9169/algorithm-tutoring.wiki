@@ -1,5 +1,5 @@
 ```
-우리들의 스터디 협업 규칙
+[우리들의 스터디 협업 규칙](https://github.com/kingyong9169/algorithm-tutoring/wiki/Branch-&-Pull-Request-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ```
 ```
 Commit 컨벤션
