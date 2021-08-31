@@ -1,1 +1,1 @@
-Welcome to the algorithm-tutoring wiki!
+우리들의 스터디 협업 규칙, Commit 컨벤션, branch 컨벤션, pull request 컨벤션을 읽고 이것을 꼭 지켜주세요.
