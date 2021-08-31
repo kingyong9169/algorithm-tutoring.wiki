@@ -5,9 +5,6 @@
 Commit 컨벤션
 ```
 ```
-branch 컨벤션
-```
-```
-pull request 컨벤션
+Branch & Pull Request 컨벤션
 ```
 위 내용들을 읽고 이것을 꼭 지켜주세요.
